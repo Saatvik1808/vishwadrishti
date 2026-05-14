@@ -1,0 +1,25 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python-version
+
+# data + runs
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+runs/
+
+# editor / os
+.DS_Store
+.idea/
+.vscode/
+
+# wandb
+wandb/
+
+# ruff / pytest
+.ruff_cache/
+.pytest_cache/
